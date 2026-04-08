@@ -14,7 +14,7 @@ const Index = () => {
         <VisionSection />
       </ScrollReveal>
       <ScrollReveal delay={100}>
-        <TeamHighlights />
+        <TeamHighlights /> 
       </ScrollReveal>
       {/* <ScrollReveal delay={100}>
         <SponsorsSection />
